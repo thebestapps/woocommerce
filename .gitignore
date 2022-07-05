@@ -4,7 +4,6 @@ Thumbs.db
 
 # IDE files
 .idea
-.vscode/*
 project.xml
 project.properties
 .project
@@ -95,3 +94,4 @@ allure-results
 
 # Turborepo
 .turbo
+config.bat
